@@ -4,6 +4,13 @@ DistributedFS is a learning-oriented implementation of a custom, chunk-based dis
 
 > **Project status:** Architecture and implementation plan. The documents define the intended system; they do not claim that the services are already implemented.
 
+## Start here: implementation and testing
+
+- [Antigravity master prompt](ANTIGRAVITY_MASTER_PROMPT.md): copy the entire file into the coding agent for a single autonomous implementation run.
+- [M1 execution baseline and acceptance gates](docs/implementation/m1-execution-baseline.md): concrete decisions resolving the initial design; use A01–A13 to verify the local cluster, A14 for repair.
+
+The project is currently documentation-first. Build and verify M1 before adding infrastructure or claiming production readiness.
+
 ## Documentation
 
 | Document | Purpose |
